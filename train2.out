@@ -1,0 +1,21 @@
+[2026-03-18 17:47:16,974 INFO] Loading checkpoint from experiments/checkpoints2_ts/model_step_290000.pt
+[2026-03-18 17:47:35,974 INFO] Loading train dataset from data2/seqdata.train.0.pt, number of examples: 40029
+[2026-03-18 17:47:35,974 INFO] Loading vocab from checkpoint at experiments/checkpoints2_ts/model_step_290000.pt.
+[2026-03-18 17:47:35,975 INFO]  * vocabulary size. source = 53; target = 53
+[2026-03-18 17:47:35,975 INFO] Building model...
+[2026-03-18 17:47:39,236 INFO] encoder: 5274368
+[2026-03-18 17:47:39,236 INFO] decoder: 6329141
+[2026-03-18 17:47:39,236 INFO] * number of parameters: 11603509
+[2026-03-18 17:47:41,477 INFO] Start training...
+[2026-03-18 17:48:03,566 INFO] Loading train dataset from data2/seqdata.train.0.pt, number of examples: 40029
+[2026-03-18 17:48:25,590 INFO] Step 290100/500000; acc:  99.99; ppl:  1.00; xent: 0.00; lr: 0.00023; 61397/66154 tok/s;     22 sec
+[2026-03-18 17:48:57,719 INFO] Loading train dataset from data2/seqdata.train.0.pt, number of examples: 40029
+290200  ok
+[2026-03-18 17:49:11,737 INFO] Step 290200/500000; acc: 100.00; ppl:  1.00; xent: 0.00; lr: 0.00023; 52275/56750 tok/s;     68 sec
+[2026-03-18 17:49:52,270 INFO] Loading train dataset from data2/seqdata.train.0.pt, number of examples: 40029
+[2026-03-18 17:49:58,020 INFO] Step 290300/500000; acc:  99.09; ppl:  1.02; xent: 0.02; lr: 0.00023; 40552/58328 tok/s;    114 sec
+290400  ok
+[2026-03-18 17:50:22,606 INFO] Step 290400/500000; acc:  99.99; ppl:  1.00; xent: 0.00; lr: 0.00023; 63810/67412 tok/s;    139 sec
+[2026-03-18 17:50:53,434 INFO] Loading train dataset from data2/seqdata.train.0.pt, number of examples: 40029
+[2026-03-18 17:51:13,387 INFO] Step 290500/500000; acc:  99.98; ppl:  1.00; xent: 0.00; lr: 0.00023; 48151/54042 tok/s;    190 sec
+[2026-03-18 17:51:50,953 INFO] Loading train dataset from data2/seqdata.train.0.pt, number of examples: 40029
